@@ -1,0 +1,10 @@
+# MCP 清单文件
+# 定义了这个记忆上下文包的元数据和入口点
+
+name = "general-project-rules"
+version = "0.1.0"
+description = "一套通用的项目开发规则，作为新项目的标准记忆。"
+
+# 定义上下文的入口文件
+# 当其他项目引入此 MCP 时，AI 会从这个文件开始读取记忆
+context = ["rule.md"]
